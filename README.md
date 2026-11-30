@@ -121,7 +121,7 @@ A pagina e composta por nove secoes:
 7. Preservacao da Madeira — banner com manifesto sobre sustentabilidade e preservacao.
 8. Duvidas Frequentes — secao de FAQ com acordeao nativo em HTML5 (elemento details/summary).
 9. Contato e Orcamento — formulario de abertura de conversa com sugestao de mensagem para WhatsApp.
-10. Rodape — identidade da marca, links de navegacao, CTA e informacoes legais.
+10. Rodape — identidade da marca, links de navegacao, contato direto pelo WhatsApp e informacoes legais.
 
 Arquivos presentes:
 - `index.html` — estrutura completa da landing page em HTML5 semantico.
@@ -168,6 +168,9 @@ Icones e logotipo (formato SVG):
 
 #### Link de Hospedagem do MVP:
 https://gabriel-candido-silva.github.io/Piso-F-cil/
+
+#### Contato Oficial do Parceiro (WhatsApp):
+https://wa.me/5515991736061 (Daniel Laranjeira · +55 15 99173-6061)
 ---
 
 ## Tecnologias Utilizadas
