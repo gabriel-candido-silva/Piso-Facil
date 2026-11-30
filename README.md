@@ -115,7 +115,7 @@ A pagina e composta por nove secoes:
 1. Navegacao — header com menu de ancoras e botao de CTA para o WhatsApp.
 2. Apresentacao — hero com titulo principal, descricao do servico e imagem de destaque.
 3. Servicos — grade com os tres servicos oferecidos: Restauracao, Revitalizacao e Acabamentos.
-4. Galeria e Antes e Depois — comparacao visual ilustrativa e grade de seis estudos de ambientes.
+4. Galeria e Antes e Depois — transformacoes reais de antes e depois (area interna e deck de piscina), video demonstrativo do processo de execucao pratica e acervo de obras executadas por Daniel Laranjeira.
 5. Como Pedir seu Orcamento — tres etapas simplificadas do processo de contato.
 6. Sobre Daniel Laranjeira — apresentacao do profissional e informacoes de atendimento regional.
 7. Preservacao da Madeira — banner com manifesto sobre sustentabilidade e preservacao.
@@ -130,17 +130,26 @@ Arquivos presentes:
 
 #### MVP/assets
 
-Subpasta com todos os recursos visuais utilizados na landing page. Os arquivos foram extraidos diretamente do projeto no Figma via MCP, garantindo fidelidade ao design original.
+Subpasta com todos os recursos visuais utilizados na landing page. Contem as fotos reais e o video de execucao fornecidos pelo parceiro Daniel Laranjeira para os casos de antes e depois e galeria de obras, alem dos icones e logotipo exportados do Figma.
+
+Videos:
+- `video-execucao-daniel.mp4` — gravacao real em obra acompanhando o processo tecnico de raspagem, lixamento e restauracao executado por Daniel Laranjeira.
 
 Imagens:
 - `hero-piso.png` — imagem principal da secao de apresentacao (piso com luz natural).
-- `comparacao-ambiente.png` — imagem utilizada no bloco de comparacao antes e depois.
+- `antes-area-interna.jpeg` — registro real de assoalho de madeira antes da restauracao (desgaste e manchas).
+- `depois-area-interna.jpeg` — registro real do assoalho restaurado com verniz e brilho nobre.
+- `antes-area-externa-piscina.jpeg` — registro real de deck de piscina antes da revitalizacao (madeira desbotada e acinzentada).
+- `depois-area-externa-piscina.jpeg` — registro real do deck de piscina revitalizado e protegido contra intemperies.
+- `galeria-marchetaria.jpeg` — registro real de piso em marchetaria geometrica restaurado.
+- `galeria-taco-salao.jpeg` — registro real de amplo salao em taco de madeira nivelado e restaurado.
+- `galeria-deck-jardim.jpeg` — registro real de deck de jardim externo com protecao contra intemperies.
+- `galeria-escada.jpeg` — registro real de escada em madeira macica restaurada.
 - `contato-ambiente.png` — imagem da secao de contato e orcamento.
 - `sobre-oficio.png` — fotografia de detalhe de oficio artesanal para a secao Sobre.
 - `servico-restauracao.png` — imagem ilustrativa do servico de Restauracao.
 - `servico-revitalizacao.png` — imagem ilustrativa do servico de Revitalizacao.
 - `servico-acabamentos.png` — imagem ilustrativa do servico de Acabamentos.
-- `estudo-01.png` a `estudo-06.png` — seis fotografias ilustrativas de ambientes utilizadas na galeria.
 
 Icones e logotipo (formato SVG):
 - `logo-simbolo.svg` — simbolo da marca PisoFacil utilizado no header.
@@ -153,8 +162,6 @@ Icones e logotipo (formato SVG):
 - `icon-tree.svg` — icone de arvore para o compromisso de preservacao da madeira.
 - `icon-house.svg` — icone de casa para o compromisso de atendimento residencial.
 - `icon-leaf.svg` — icone de folha para o banner de preservacao e sustentabilidade.
-- `icon-chevrons.svg` — icone de chevrons para o indicador do comparador de antes e depois.
-- `icon-info.svg` — icone de informacao para a barra de aviso de imagens ilustrativas.
 - `icon-minus.svg` — icone de menos para o estado expandido do FAQ.
 - `icon-plus.svg` — icone de mais para o estado recolhido do FAQ.
 
