@@ -167,7 +167,7 @@ Icones e logotipo (formato SVG):
 
 
 #### Link de Hospedagem do MVP:
-https://gabriel-candido-silva.github.io/Piso-F-cil/
+https://piso-f-cil.netlify.app/
 
 #### Contato Oficial do Parceiro (WhatsApp):
 https://wa.me/5515991736061 (Daniel Laranjeira · +55 15 99173-6061)
